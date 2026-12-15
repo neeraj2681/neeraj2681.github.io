@@ -1,42 +1,42 @@
-/* Sepia palette: light by default, dark sepia via system setting or toggle. */
+/* Sage palette: calm green light theme, deep forest dark theme via system setting or toggle. */
 :root {
-  --bg: #f4ecd8;
-  --surface: #ede2c8;
-  --line: #dccdab;
-  --text: #3b2f22;
-  --muted: #6f5d48;
-  --accent: #9c4a1a;
-  --accent-soft: #e7d3b3;
-  --term-bg: #2b211a;
-  --term-text: #eadfca;
-  --term-accent: #e8955a;
+  --bg: #f4f7f2;
+  --surface: #e9f0e6;
+  --line: #d2dfcd;
+  --text: #1f2c24;
+  --muted: #56685c;
+  --accent: #2f7a57;
+  --accent-soft: #d3e8da;
+  --term-bg: #18221c;
+  --term-text: #e2ece4;
+  --term-accent: #7fd1a1;
   --term-green: #a7c47a;
-  --shadow: 0 1px 2px rgba(59, 47, 34, .06), 0 8px 24px rgba(59, 47, 34, .08);
+  --shadow: 0 1px 2px rgba(31, 44, 36, .06), 0 8px 24px rgba(31, 44, 36, .08);
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #1f1a14;
-    --surface: #2a231b;
-    --line: #3d3328;
-    --text: #e9dfcb;
-    --muted: #b4a68f;
-    --accent: #e2965c;
-    --accent-soft: #3f3022;
-    --term-bg: #15110d;
+    --bg: #131a16;
+    --surface: #1b241f;
+    --line: #2b3830;
+    --text: #e1eae3;
+    --muted: #9db0a3;
+    --accent: #72cc98;
+    --accent-soft: #213a2c;
+    --term-bg: #0e1411;
     --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px rgba(0, 0, 0, .35);
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #1f1a14;
-  --surface: #2a231b;
-  --line: #3d3328;
-  --text: #e9dfcb;
-  --muted: #b4a68f;
-  --accent: #e2965c;
-  --accent-soft: #3f3022;
-  --term-bg: #15110d;
+  --bg: #131a16;
+  --surface: #1b241f;
+  --line: #2b3830;
+  --text: #e1eae3;
+  --muted: #9db0a3;
+  --accent: #72cc98;
+  --accent-soft: #213a2c;
+  --term-bg: #0e1411;
   --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px rgba(0, 0, 0, .35);
   color-scheme: dark;
 }
@@ -94,7 +94,7 @@ nav a.active::after { content: ""; position: absolute; left: 0; right: 0; bottom
 
 /* Hero */
 .hero { display: flex; gap: 1.75rem; align-items: center; padding: 4.5rem 0 2.5rem; }
-.avatar { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; flex: none; filter: sepia(.25) saturate(.9); box-shadow: 0 0 0 4px var(--surface), 0 0 0 5px var(--line); }
+.avatar { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; flex: none; box-shadow: 0 0 0 4px var(--surface), 0 0 0 5px var(--line); }
 .kicker { margin: 0; font-family: "Ubuntu Mono", monospace; color: var(--accent); }
 h1 { margin: 0 0 .5rem; font-weight: 500; font-size: clamp(2.2rem, 6vw, 3rem); line-height: 1.1; letter-spacing: -.01em; }
 .lede { margin: 0 0 1rem; font-size: 1.15rem; color: var(--muted); }
@@ -145,7 +145,7 @@ details li::marker { color: var(--accent); }
 /* Company logos, LinkedIn style */
 .logo {
   width: 44px; height: 44px; border-radius: 50%; object-fit: cover; background: #fff;
-  box-shadow: 0 0 0 1px var(--line), 0 2px 6px rgba(59, 47, 34, .12);
+  box-shadow: 0 0 0 1px var(--line), 0 2px 6px rgba(31, 44, 36, .12);
 }
 .timeline .logo { position: absolute; left: 0; top: .1rem; transition: transform .2s ease; }
 .timeline > li:hover .logo { transform: scale(1.06); }
@@ -239,7 +239,7 @@ dialog.help {
   width: min(32rem, calc(100vw - 2rem)); padding: 1.5rem 1.75rem; border: 1px solid var(--line); border-radius: 14px;
   background: var(--bg); color: var(--text); box-shadow: 0 20px 60px rgba(0, 0, 0, .3);
 }
-dialog.help::backdrop { background: rgba(31, 26, 20, .45); backdrop-filter: blur(2px); }
+dialog.help::backdrop { background: rgba(19, 26, 22, .45); backdrop-filter: blur(2px); }
 .help h2 { margin-bottom: 1rem; }
 .help dl { display: grid; grid-template-columns: auto 1fr; gap: .6rem 1.25rem; margin: 0 0 1.25rem; align-items: baseline; }
 .help dt { display: flex; flex-wrap: wrap; gap: 2px; font: .95rem "Ubuntu Mono", monospace; color: var(--accent); max-width: 9.5rem; }
@@ -273,18 +273,18 @@ dialog#terminal {
   background: var(--term-bg); color: var(--term-text); box-shadow: 0 20px 60px rgba(0, 0, 0, .4);
   font: 1rem/1.5 "Ubuntu Mono", monospace;
 }
-dialog#terminal::backdrop { background: rgba(31, 26, 20, .45); backdrop-filter: blur(2px); }
+dialog#terminal::backdrop { background: rgba(19, 26, 22, .45); backdrop-filter: blur(2px); }
 .term-bar { display: flex; align-items: center; gap: .75rem; padding: .55rem .8rem; background: rgba(255, 255, 255, .05); }
 .dots { display: flex; gap: 6px; }
-.dots i { width: 12px; height: 12px; border-radius: 50%; background: #5c4a3c; }
-.dots i:first-child { background: #e8955a; }
-.term-title { flex: 1; text-align: center; font-weight: 700; font-size: .9rem; color: #b8a890; }
-.term-close { background: none; border: none; color: #b8a890; font-size: 1.4rem; line-height: 1; cursor: pointer; padding: 0 .25rem; }
+.dots i { width: 12px; height: 12px; border-radius: 50%; background: #3c4d42; }
+.dots i:first-child { background: #7fd1a1; }
+.term-title { flex: 1; text-align: center; font-weight: 700; font-size: .9rem; color: #a3b8aa; }
+.term-close { background: none; border: none; color: #a3b8aa; font-size: 1.4rem; line-height: 1; cursor: pointer; padding: 0 .25rem; }
 .term-close:hover { color: var(--term-text); }
 .term-body { height: min(24rem, 60vh); overflow-y: auto; padding: .9rem 1rem; }
 #term-out p { margin: 0; white-space: pre-wrap; word-break: break-word; }
 #term-out .cmd { color: var(--term-text); }
-#term-out .dim { color: #9c8e78; }
+#term-out .dim { color: #8a9e90; }
 #term-out .red { color: #e5735c; }
 #term-out .sha a { color: #e8c35a; }
 #term-out a { color: var(--term-accent); }

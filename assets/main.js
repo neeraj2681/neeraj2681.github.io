@@ -9,7 +9,7 @@
     try { value === undefined ? localStorage.removeItem(key) : localStorage.setItem(key, value); } catch (e) {}
   }
 
-  // Theme toggle (sepia <-> dark sepia)
+  // Theme toggle (light <-> dark)
   var darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
   function currentTheme() {
     return root.dataset.theme || (darkQuery.matches ? 'dark' : 'light');
@@ -164,7 +164,7 @@
       }
     },
     theme: {
-      desc: 'toggle dark sepia',
+      desc: 'toggle dark mode',
       run: function () {
         setTheme(currentTheme() === 'dark' ? 'light' : 'dark');
         print('theme: ' + currentTheme());

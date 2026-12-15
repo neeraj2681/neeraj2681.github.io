@@ -114,7 +114,7 @@
     },
     whoami: {
       desc: 'who is this',
-      run: function () { print('Niraj Kumar — Data Scientist II @ VinFast (GSM). Dispatch, fraud, ML, GenAI, books, Stoicism.'); }
+      run: function () { print('Niraj Kumar — Data Scientist II @ GreenSM (Xanh SM, VinFast). Dispatch, fraud, ML, GenAI, books, Stoicism.'); }
     },
     about: {
       desc: 'jump to about',
@@ -123,11 +123,18 @@
     work: {
       desc: 'work history',
       run: function () {
-        print('2026–now   Data Scientist II       VinFast (GSM)');
+        print('2026–now   Data Scientist II       GreenSM (Xanh SM)');
         print('2024–2026  Senior Data Scientist   Accertify');
         print('2022–2024  Data Scientist          American Express');
         print('2020–2022  M.Tech CS               Indian Statistical Institute');
         print('<span class="dim">type `open work` to jump to details</span>');
+      }
+    },
+    projects: {
+      desc: 'side projects',
+      run: function () {
+        $$('.project h3 a').forEach(function (a) { print('• ' + link(a.href, escapeHtml(a.textContent.trim()))); });
+        print('<span class="dim">type `open projects` to jump to them</span>');
       }
     },
     now: {
@@ -153,7 +160,7 @@
       run: function (args) {
         var id = args[0];
         if (id && document.getElementById(id)) goTo(id);
-        else print('usage: open about|work|now|contact');
+        else print('usage: open about|work|projects|now|contact');
       }
     },
     theme: {

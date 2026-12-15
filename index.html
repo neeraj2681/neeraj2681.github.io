@@ -4,7 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Niraj Kumar</title>
-  <meta name="description" content="Niraj Kumar — Data Scientist building ML and GenAI systems for ride-hailing dispatch and fraud detection. Experience and notes.">
+  <meta name="description" content="Niraj Kumar, data scientist building ML and GenAI systems for ride-hailing dispatch and fraud detection. Work, side projects and notes.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Niraj Kumar · Data Scientist">
+  <meta property="og:description" content="ML and GenAI for real-time ride-hailing dispatch and fraud detection. Work, side projects and notes.">
+  <meta property="og:url" content="https://neeraj2681.github.io/">
+  <meta property="og:image" content="https://neeraj2681.github.io/assets/avatar.jpg">
+  <meta name="twitter:card" content="summary">
   <meta name="theme-color" content="#f4ecd8" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1f1a14" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23f4ecd8'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='15' font-weight='700' text-anchor='middle' fill='%239c4a1a'%3Enk%3C/text%3E%3C/svg%3E">
@@ -12,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,400&family=Ubuntu+Mono:wght@400;700&display=swap" rel="stylesheet">
   <!-- Bump ?v= here and on main.js below whenever style.css or main.js changes, so browsers never mix old and new files. -->
-  <link rel="stylesheet" href="assets/style.css?v=2026-10-31.1">
+  <link rel="stylesheet" href="assets/style.css?v=2026-12-15.1">
   <script>
     // Apply saved theme before paint to avoid a flash.
     try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
@@ -27,6 +33,7 @@
       <nav aria-label="Sections">
         <a href="#about">about</a>
         <a href="#work">work</a>
+        <a href="#projects">projects</a>
         <a href="#now">now</a>
         <a href="#contact">contact</a>
       </nav>
@@ -48,7 +55,12 @@
       <div>
         <p class="kicker" id="greeting">Hello, I'm</p>
         <h1>Niraj Kumar</h1>
-        <p class="lede">Data Scientist at <strong>VinFast (GSM)</strong>, building real-time dispatch for ride-hailing, after four years of ML and GenAI for fraud detection.</p>
+        <p class="lede">Data Scientist at <strong>GreenSM</strong>, building real-time dispatch for Vietnam's largest ride-hailing platform, after four years of ML and GenAI for fraud detection.</p>
+        <ul class="stats" aria-label="Highlights">
+          <li><strong>~1M</strong> trips a day dispatched</li>
+          <li><strong>$1M+</strong> fraud savings</li>
+          <li><strong>4+ yrs</strong> ML &amp; GenAI</li>
+        </ul>
         <ul class="links">
           <li><a href="https://github.com/neeraj2681" rel="me">GitHub</a></li>
           <li><a href="https://www.linkedin.com/in/neerajbhatt2/" rel="me">LinkedIn</a></li>
@@ -70,20 +82,22 @@
       <h2><span class="num">02</span> Work</h2>
       <ol class="timeline">
         <li>
+          <img class="logo" src="assets/logos/greensm.png" width="44" height="44" alt="GreenSM logo">
           <details open>
             <summary>
               <span class="role">Data Scientist II</span>
-              <span class="org">VinFast <small>(GSM – Green SM)</small></span>
+              <span class="org">GreenSM <small>(Xanh SM, VinFast)</small></span>
               <span class="when">Aug 2026 – now</span>
             </summary>
             <ul>
-              <li>Building a <strong>dynamic dispatch system</strong> that tunes matching parameters (search radius, pickup distance, batching window) in real time from local supply and demand.</li>
-              <li>Measuring how those parameters move acceptance rate, ETA, match rate and cancellations, to replace static city-level settings with adaptive, data-driven ones.</li>
+              <li>Built a real-time <strong>dynamic dispatch system</strong> for Xanh SM, Vietnam's largest ride-hailing platform (<strong>~1M trips a day</strong>), tuning search radius, pickup distance and batching window from local supply and demand. Live in production since Nov 2026.</li>
+              <li>Designed <strong>switchback experiments</strong> by zone and time window, with acceptance rate, ETA, match rate and cancellations as success and guardrail metrics.</li>
             </ul>
             <p class="tags"><span>Marketplace analytics</span><span>Experimentation</span><span>Python</span></p>
           </details>
         </li>
         <li>
+          <img class="logo" src="assets/logos/accertify.png" width="44" height="44" alt="Accertify logo">
           <details>
             <summary>
               <span class="role">Senior Data Scientist</span>
@@ -101,6 +115,7 @@
           </details>
         </li>
         <li>
+          <img class="logo" src="assets/logos/amex.svg" width="44" height="44" alt="American Express logo">
           <details>
             <summary>
               <span class="role">Data Scientist</span>
@@ -120,8 +135,8 @@
 
       <h3 class="sub">Education</h3>
       <ul class="edu">
-        <li><span><strong>M.Tech, Computer Science</strong> · Indian Statistical Institute, Kolkata<br><small class="muted">Thesis: reconstruction and prediction approaches for anomaly detection in surveillance videos</small></span><span class="when">2020 – 22</span></li>
-        <li><span><strong>B.Tech, Computer Science &amp; Engineering</strong> · G. B. Pant Engineering College, Pauri</span><span class="when">2015 – 19</span></li>
+        <li><img class="logo sm" src="assets/logos/isi.png" width="36" height="36" alt="Indian Statistical Institute logo"><span><strong>M.Tech, Computer Science</strong> · Indian Statistical Institute, Kolkata<br><small class="muted">Thesis: reconstruction and prediction approaches for anomaly detection in surveillance videos</small></span><span class="when">2020 – 22</span></li>
+        <li><img class="logo sm" src="assets/logos/gbpiet.png" width="36" height="36" alt="G. B. Pant college logo"><span><strong>B.Tech, Computer Science &amp; Engineering</strong> · G. B. Pant Engineering College, Pauri</span><span class="when">2015 – 19</span></li>
       </ul>
 
       <h3 class="sub">Skills</h3>
@@ -133,8 +148,62 @@
       </dl>
     </section>
 
+    <section id="projects" class="section">
+      <h2><span class="num">03</span> Projects</h2>
+      <p class="muted">Things I build after hours, mostly to scratch my own itch.</p>
+      <div class="projects">
+        <article class="project featured">
+          <div class="project-head">
+            <h3><a href="https://vocabsensei.win/" target="_blank" rel="noopener">Vocab Sensei</a></h3>
+            <span class="badge live">Live</span>
+          </div>
+          <p>Learn the words of your next read before you read them. Quizzes and pictures for around 600 words, ready before you open the book.</p>
+          <p class="tags"><span>Web app</span><span>Vocabulary</span><span>Quizzes</span></p>
+          <p class="project-links"><a href="https://vocabsensei.win/" target="_blank" rel="noopener">Try it ↗</a></p>
+        </article>
+        <article class="project">
+          <div class="project-head">
+            <h3><a href="https://github.com/neeraj2681/llms_from_scratch_experiments" target="_blank" rel="noopener">LLMs from scratch</a></h3>
+          </div>
+          <p>A GPT built piece by piece: data loader, attention, and the full model architecture, chapter by chapter.</p>
+          <p class="tags"><span>PyTorch</span><span>Transformers</span></p>
+          <p class="project-links"><a href="https://github.com/neeraj2681/llms_from_scratch_experiments" target="_blank" rel="noopener">Code ↗</a></p>
+        </article>
+        <article class="project">
+          <div class="project-head">
+            <h3><a href="https://github.com/neeraj2681/youtube_playlist_sorter" target="_blank" rel="noopener">YouTube playlist sorter</a></h3>
+          </div>
+          <p>Sorts Watch Later, or any playlist, by video length, with filters, so short videos stop hiding behind three-hour lectures.</p>
+          <p class="tags"><span>Streamlit</span><span>YouTube API</span></p>
+          <p class="project-links"><a href="https://github.com/neeraj2681/youtube_playlist_sorter" target="_blank" rel="noopener">Code ↗</a></p>
+        </article>
+        <article class="project">
+          <div class="project-head">
+            <h3><a href="https://github.com/neeraj2681/substack_to_instapaper_to_kobo" target="_blank" rel="noopener">Substack → Kobo</a></h3>
+          </div>
+          <p>A scheduled job that saves new Substack posts to Instapaper, so they land on my Kobo e-reader to read later.</p>
+          <p class="tags"><span>Python</span><span>Cron</span><span>Instapaper</span></p>
+          <p class="project-links"><a href="https://github.com/neeraj2681/substack_to_instapaper_to_kobo" target="_blank" rel="noopener">Code ↗</a></p>
+        </article>
+        <article class="project">
+          <div class="project-head">
+            <h3><a href="https://github.com/neeraj2681/bookmark_synchronizer" target="_blank" rel="noopener">Bookmark synchronizer</a></h3>
+          </div>
+          <p>A Chrome extension that saves bookmarks to AWS S3 in one click, with auto-tagging and search.</p>
+          <p class="tags"><span>Chrome extension</span><span>AWS S3</span></p>
+          <p class="project-links"><a href="https://github.com/neeraj2681/bookmark_synchronizer" target="_blank" rel="noopener">Code ↗</a></p>
+        </article>
+      </div>
+      <h3 class="sub">Research</h3>
+      <ul class="research">
+        <li><strong>Sequential fraud detection with LLMs.</strong> Fine-tuned Qwen2.5-1.5B with LoRA on card-transaction sequences, scored anomalies by perplexity and benchmarked against XGBoost.</li>
+        <li><strong>RAG fraud investigation assistant.</strong> LangChain, FAISS and sentence-transformers surface similar past cases and policy context for analysts reviewing flagged transactions.</li>
+      </ul>
+      <p class="more"><a href="https://github.com/neeraj2681?tab=repositories" target="_blank" rel="noopener">Everything else on GitHub →</a></p>
+    </section>
+
     <section id="now" class="section">
-      <h2><span class="num">03</span> Now</h2>
+      <h2><span class="num">04</span> Now</h2>
       <p class="reading" id="reading" hidden></p>
       <p class="muted">Other than work, I'm currently trying out:</p>
       <ul class="now">
@@ -149,8 +218,8 @@
     </section>
 
     <section id="contact" class="section">
-      <h2><span class="num">04</span> Contact</h2>
-      <p>The quickest way to reach me is email. Happy to talk about ML, fraud, books or Stoicism.</p>
+      <h2><span class="num">05</span> Contact</h2>
+      <p>The quickest way to reach me is email. Happy to talk about ML, dispatch, fraud, books or Stoicism.</p>
       <div class="contact-row">
         <a class="email" href="mailto:neeraj2681@gmail.com">neeraj2681@gmail.com</a>
         <button type="button" class="btn" id="copy-email" data-email="neeraj2681@gmail.com">Copy</button>
@@ -193,6 +262,6 @@
 
   <div class="float-toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="assets/main.js?v=2026-10-31.1"></script>
+  <script src="assets/main.js?v=2026-12-15.1"></script>
 </body>
 </html>

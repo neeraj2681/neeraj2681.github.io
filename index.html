@@ -89,21 +89,24 @@
               <span class="org">GreenSM <small>(Xanh SM, VinFast)</small></span>
               <span class="when">Aug 2026 – now</span>
             </summary>
+            <p class="ctx">Xanh SM is Vietnam's largest ride-hailing platform, with an all-electric fleet running about a million trips a day. I work on dispatch: the logic that decides which driver gets which ride, and how fast.</p>
             <ul>
-              <li>Built a real-time <strong>dynamic dispatch system</strong> for Xanh SM, Vietnam's largest ride-hailing platform (<strong>~1M trips a day</strong>), tuning search radius, pickup distance and batching window from local supply and demand. Live in production since Nov 2026.</li>
-              <li>Designed <strong>switchback experiments</strong> by zone and time window, with acceptance rate, ETA, match rate and cancellations as success and guardrail metrics.</li>
+              <li>Built a real-time <strong>dynamic dispatch system</strong> that tunes matching parameters (search radius, pickup distance, batching window) for each zone from live supply and demand, replacing fixed city-wide settings. <strong>Live in production since Nov 2026.</strong></li>
+              <li>Chose <strong>acceptance rate, ETA, match rate and cancellations</strong> as the success and guardrail metrics, so a gain for riders never comes at a hidden cost to drivers, or the other way round.</li>
+              <li>Designed <strong>switchback experiments</strong> by zone and time window, because riders and drivers share one market and a plain A/B split would leak between groups.</li>
             </ul>
-            <p class="tags"><span>Marketplace analytics</span><span>Experimentation</span><span>Python</span></p>
+            <p class="tags"><span>Marketplace ML</span><span>Real-time systems</span><span>Switchback testing</span><span>Python</span><span>SQL</span></p>
           </details>
         </li>
         <li>
           <img class="logo" src="assets/logos/accertify.png" width="44" height="44" alt="Accertify logo">
-          <details>
+          <details open>
             <summary>
               <span class="role">Senior Data Scientist</span>
               <span class="org">Accertify, AI Team <small>(demerged from American Express)</small></span>
               <span class="when">May 2024 – Jul 2026</span>
             </summary>
+            <p class="ctx">Accertify protects large merchants from payment fraud and chargebacks. On its AI team I built the models that decide which transactions are approved, declined or sent to a human analyst, and brought LLMs into that work.</p>
             <ul>
               <li>Designed ML decisioning systems with gradient boosted trees and rule engines that <strong>auto-resolved ~60% of review queues</strong>, delivering <strong>$1M+</strong> in cost savings and fraud-dollar recovery.</li>
               <li>Engineered a 100M+ record, 250+ feature PySpark dataset with external risk signals, monitored daily through Prometheus and Grafana.</li>
@@ -116,16 +119,18 @@
         </li>
         <li>
           <img class="logo" src="assets/logos/amex.svg" width="44" height="44" alt="American Express logo">
-          <details>
+          <details open>
             <summary>
               <span class="role">Data Scientist</span>
               <span class="org">American Express, Global Decision Science</span>
               <span class="when">Aug 2022 – Apr 2024</span>
             </summary>
+            <p class="ctx">Global Decision Science builds the risk models behind American Express. I worked on fraud detection for the Money Transfer, Retail and Travel businesses, from data and modelling to deployment and monitoring.</p>
             <ul>
               <li>Awarded <strong>Employee of the Quarter</strong> for a first-of-its-kind fraud detection framework for the Money Transfer vertical, cutting false negatives and chargeback exposure.</li>
               <li>Built gradient boosted fraud models for Money Transfer, Retail and Travel, deployed as FastAPI microservices on AWS.</li>
-              <li>Developed a label-denoising method for over-marked training samples, reducing target noise by ~15%.</li>
+              <li>Designed ML-layered rule engines to handle <strong>seasonal fraud spikes</strong>.</li>
+              <li>Developed a label-denoising method for over-marked training samples, reducing target noise by <strong>~15%</strong>.</li>
               <li>Automated daily model monitoring with Airflow.</li>
             </ul>
             <p class="tags"><span>Python</span><span>Gradient boosting</span><span>FastAPI</span><span>AWS</span><span>Airflow</span></p>

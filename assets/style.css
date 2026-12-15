@@ -157,7 +157,7 @@ details li::marker { color: var(--accent); }
 .stats strong { color: var(--accent); font-weight: 500; }
 
 /* Projects */
-.projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.25rem; }
+.projects { display: grid; grid-template-columns: 1fr; gap: 1rem; margin-top: 1.25rem; }
 .project {
   display: flex; flex-direction: column; padding: 1.1rem 1.2rem 1rem; border-radius: 14px;
   background: var(--surface); border: 1px solid var(--line);

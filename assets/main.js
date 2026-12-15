@@ -241,7 +241,7 @@
       }, 120);
     },
     sleep: function () {
-      print("It's 4 AM somewhere. College me says stay up; present me says go to bed.");
+      print("It's 3 AM somewhere. College me says stay up; present me says go to bed.");
       print('Present me wins. Mostly.', 'dim');
     }
   };

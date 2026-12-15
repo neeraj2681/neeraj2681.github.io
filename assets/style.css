@@ -156,10 +156,10 @@ details li::marker { color: var(--accent); }
 .skillset { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem; }
 .skill { padding: .95rem 1.05rem .8rem; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--accent); }
 .skill h4 { margin: 0 0 .3rem; font-weight: 500; font-size: 1rem; }
-.skill p { margin: 0 0 .65rem; font-size: .95rem; color: var(--muted); }
-.skill .tags { margin: 0; }
-.langs { margin: 1rem 0 0; color: var(--muted); }
-.langs strong { color: var(--text); }
+.skill p { margin: 0 0 .6rem; font-size: .95rem; color: var(--muted); }
+.skill .proof { color: var(--text); font-weight: 400; padding-left: .9rem; position: relative; }
+.skill .proof::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+.skill .stack { margin: 0; font: .82rem "Ubuntu Mono", monospace; color: var(--muted); opacity: .85; }
 
 /* Hero highlights */
 .stats { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin: 0 0 1.1rem; }

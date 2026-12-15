@@ -180,6 +180,8 @@ details li::marker { color: var(--accent); }
 .project h3 a { color: var(--text); text-decoration: none; }
 .project h3 a:hover { color: var(--accent); }
 .project p { margin: 0 0 .75rem; font-size: .98rem; }
+.project .why { font-size: .93rem; color: var(--muted); font-style: italic; border-left: 2px solid var(--accent); padding-left: .65rem; }
+.project .why strong { color: var(--text); font-style: normal; font-weight: 500; }
 .project .tags { margin-top: auto; margin-bottom: .6rem; }
 .project-links { margin: 0 !important; font: .95rem "Ubuntu Mono", monospace; }
 .project-links a { text-decoration: none; }

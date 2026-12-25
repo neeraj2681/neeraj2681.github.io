@@ -95,7 +95,6 @@ nav a.active::after { content: ""; position: absolute; left: 0; right: 0; bottom
 /* Hero */
 .hero { display: flex; gap: 1.75rem; align-items: center; padding: 4.5rem 0 2.5rem; }
 .avatar { width: 160px; height: 160px; border-radius: 50%; object-fit: cover; flex: none; box-shadow: 0 0 0 4px var(--surface), 0 0 0 5px var(--line); }
-.kicker { margin: 0; font-family: "Ubuntu Mono", monospace; color: var(--accent); }
 h1 { margin: 0 0 .5rem; font-weight: 500; font-size: clamp(2.2rem, 6vw, 3rem); line-height: 1.1; letter-spacing: -.01em; }
 .lede { margin: 0 0 1rem; font-size: 1.15rem; color: var(--muted); }
 .lede strong { color: var(--text); }
@@ -346,7 +345,6 @@ dialog#terminal::backdrop { background: rgba(19, 26, 22, .45); backdrop-filter: 
   .reveal { opacity: 1 !important; transform: none !important; }
   .hero { padding: 0 0 6pt; gap: 14pt; }
   .avatar { width: 64px; height: 64px; box-shadow: none; filter: grayscale(1); }
-  .kicker { display: none; }
   h1 { font-size: 22pt; margin-bottom: 2pt; }
   .lede { font-size: 10.5pt; margin-bottom: 4pt; }
   .links { font-size: 9pt; gap: 2pt 12pt; }

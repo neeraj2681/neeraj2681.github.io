@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,400&family=Ubuntu+Mono:wght@400;700&display=swap" rel="stylesheet">
   <!-- Bump ?v= here and on main.js below whenever style.css or main.js changes, so browsers never mix old and new files. -->
-  <link rel="stylesheet" href="assets/style.css?v=2026-12-25.2">
+  <link rel="stylesheet" href="assets/style.css?v=2026-12-25.3">
   <script>
     // Apply saved theme before paint to avoid a flash.
     try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
@@ -91,8 +91,8 @@
             <p class="ctx">Xanh SM is Vietnam's largest ride-hailing platform, with an all-electric fleet running about a million trips a day. I work on dispatch: the logic that decides which driver gets which ride, and how fast.</p>
             <ul>
               <li>Built a real-time <strong>dynamic dispatch system</strong> that tunes matching parameters (search radius, pickup distance, batching window) for each zone from live supply and demand, replacing fixed city-wide settings. <strong>Live in production since Nov 2026.</strong></li>
-              <li>Chose <strong>acceptance rate, ETA, match rate and cancellations</strong> as the success and guardrail metrics, so a gain for riders never comes at a hidden cost to drivers, or the other way round.</li>
-              <li>Designed <strong>switchback experiments</strong> by zone and time window, because riders and drivers share one market and a plain A/B split would leak between groups.</li>
+              <li>Cut <strong>P90 assignment time by 10%</strong> in initial switchback results, with post-assignment cancellation and completion rates holding steady.</li>
+              <li>Defined the <strong>North Star and guardrail metrics</strong> and designed the full <strong>switchback experiment</strong> to measure impact, by zone and time window, because riders and drivers share one market and a plain A/B split would leak between groups.</li>
             </ul>
             <p class="tags"><span>Marketplace ML</span><span>Real-time systems</span><span>Switchback testing</span><span>Python</span><span>SQL</span></p>
           </details>
@@ -255,6 +255,6 @@
 
   <div class="float-toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="assets/main.js?v=2026-12-25.2"></script>
+  <script src="assets/main.js?v=2026-12-25.3"></script>
 </body>
 </html>

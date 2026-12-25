@@ -114,7 +114,7 @@
     },
     whoami: {
       desc: 'who is this',
-      run: function () { print('Niraj Kumar — Data Scientist II @ GreenSM (Xanh SM, VinFast). Dispatch, fraud, ML, GenAI, books, Stoicism.'); }
+      run: function () { print('Niraj Kumar — Senior Data Scientist @ GreenSM (Xanh SM, VinFast). Dispatch, fraud, ML, GenAI, books, Stoicism.'); }
     },
     about: {
       desc: 'jump to about',
@@ -123,7 +123,7 @@
     work: {
       desc: 'work history',
       run: function () {
-        print('2026–now   Data Scientist II       GreenSM (Xanh SM)');
+        print('2026–now   Senior Data Scientist   GreenSM (Xanh SM)');
         print('2024–2026  Senior Data Scientist   Accertify');
         print('2022–2024  Data Scientist          American Express');
         print('2020–2022  M.Tech CS               Indian Statistical Institute');
